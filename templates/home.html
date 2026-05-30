@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Bosh sahifa</title>
+</head>
+<body>
+    <h1>Xush kelibsiz, {{ request.user.username }}</h1>
+    <p><a href="{% url 'post_list' %}">Postlar</a></p>
+    <p><a href="{% url 'post_create' %}">Post yaratish</a></p>
+    <p><a href="{% url 'logout' %}">Chiqish</a></p>
+</body>
+</html>
